@@ -134,7 +134,7 @@ struct FloatingChartPanel: View {
                 
                 StatColumn(
                     label: "Gain/Loss",
-                    value: stock.gainLossPercent.formatted(.percent.precision(.fractionLength(1))),
+                    value: (stock.gainLossPercent / 100).formatted(.percent.precision(.fractionLength(1))),
                     color: stock.gainLossPercent >= 0 ? .green : .red
                 )
             }

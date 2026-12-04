@@ -205,6 +205,6 @@ final class APIErrorTests: XCTestCase {
     func testErrorDescriptions() {
         XCTAssertEqual(APIError.invalidURL.errorDescription, "Invalid URL")
         XCTAssertEqual(APIError.invalidData.errorDescription, "Unable to parse response")
-        XCTAssertEqual(APIError.noPriceData.errorDescription, "No price data available")
+        XCTAssertEqual(APIError.noPriceData.errorDescription, "No price data available for this symbol")
     }
 }

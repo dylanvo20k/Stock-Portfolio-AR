@@ -217,7 +217,7 @@ struct PerformerRow: View {
             VStack(alignment: .trailing, spacing: 4) {
                 HStack(spacing: 4) {
                     Image(systemName: stock.gainLossPercent >= 0 ? "arrow.up.right" : "arrow.down.right")
-                    Text(stock.gainLossPercent, format: .percent.precision(.fractionLength(2)))
+                    Text(stock.gainLossPercent / 100, format: .percent.precision(.fractionLength(2)))
                 }
                 .font(.headline)
                 .foregroundStyle(color)

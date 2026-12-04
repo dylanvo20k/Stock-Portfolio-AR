@@ -1,5 +1,5 @@
 //
-//  Stock 2.swift
+//  Stock.swift
 //  StockPortfolioAR
 //
 //  Created by Dylan Vo on 10/28/25.
@@ -27,7 +27,7 @@ class Stock {
         self.lastUpdated = Date()
     }
     
-    // Computed properties (like your Java methods)
+    // Computed properties
     var totalShares: Int {
         transactions.reduce(0) { $0 + $1.shares }
     }

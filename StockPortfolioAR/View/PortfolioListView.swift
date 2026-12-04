@@ -195,7 +195,7 @@ struct StockRow: View {
                 
                 HStack(spacing: 4) {
                     Image(systemName: stock.gainLossPercent >= 0 ? "arrow.up.right" : "arrow.down.right")
-                    Text(stock.gainLossPercent, format: .percent.precision(.fractionLength(2)))
+                    Text(stock.gainLossPercent / 100, format: .percent.precision(.fractionLength(2)))
                 }
                 .font(.caption)
                 .foregroundStyle(stock.gainLossPercent >= 0 ? .green : .red)

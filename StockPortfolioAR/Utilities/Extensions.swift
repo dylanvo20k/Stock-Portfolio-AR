@@ -7,9 +7,6 @@
 
 import Foundation
 
-// You can add helpful extensions here later
-// For example:
-
 extension Double {
     var asCurrency: String {
         let formatter = NumberFormatter()

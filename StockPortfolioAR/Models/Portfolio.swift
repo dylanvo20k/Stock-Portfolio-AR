@@ -15,12 +15,10 @@ class Portfolio {
         self.createdDate = Date()
     }
     
-    // Java equivalent: calculatePortfolioValue
     func totalValue() -> Double {
         stocks.reduce(0) { $0 + $1.currentValue }
     }
     
-    // Java equivalent: getComposition
     func composition() -> [String: Int] {
         var comp: [String: Int] = [:]
         for stock in stocks {
@@ -29,7 +27,6 @@ class Portfolio {
         return comp
     }
     
-    // Java equivalent: getValueDistribution
     func valueDistribution() -> [String: Double] {
         var dist: [String: Double] = [:]
         for stock in stocks {
